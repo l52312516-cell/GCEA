@@ -4,3 +4,7 @@
 !/.gitignore
 !/README.md
 !/DISCLAIMER.md
+!/使用说明.md
+!/assets/
+/assets/*
+!/assets/activation-example.png
